@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "106368466362",
+    "project_id": "dapurmamma-app-76391",
+    "storage_bucket": "dapurmamma-app-76391.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:106368466362:android:8e5f940f4c536171797183",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB06z78izD5yVoS_S6WkKDdIS_-7Z9uWio"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

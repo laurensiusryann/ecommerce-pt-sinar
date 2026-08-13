@@ -1,0 +1,29 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "functions": {
+    "source": "firebase_functions"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "dapurmamma-app-76391",
+          "appId": "1:106368466362:android:8e5f940f4c536171797183",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "dapurmamma-app-76391",
+          "configurations": {
+            "android": "1:106368466362:android:8e5f940f4c536171797183",
+            "web": "1:106368466362:web:a568ee21fd6162b1797183",
+            "windows": "1:106368466362:web:b450d4c74192d0c4797183"
+          }
+        }
+      }
+    }
+  }
+}
